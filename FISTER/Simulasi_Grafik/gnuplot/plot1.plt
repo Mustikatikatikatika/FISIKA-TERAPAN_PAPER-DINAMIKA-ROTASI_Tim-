@@ -1,0 +1,17 @@
+
+set terminal windows
+set title "Dinamika Kecepatan Sudut Motor BLDC"
+set xlabel "Waktu (s)"
+set ylabel "Kecepatan Sudut (rad/s)"
+
+set grid
+set key bottom right
+set border linewidth 1.2
+set datafile separator ","
+
+set style line 1 lc rgb "#15966B" lw 2.5
+
+plot "D:/FISTER/Simulasi_Grafik/data/nominal.csv" \
+     using 1:2 every ::1 \
+     with lines ls 1 \
+     title "Kecepatan Sudut BLDC"

@@ -1,0 +1,30 @@
+RINGKASAN SIMULASI DINAMIKA ROTASI BLDC
+========================================
+
+DATA ACUAN DAN ASUMSI
+Tegangan nominal       : 22.2 V
+RPM acuan              : 6250.0 RPM
+Daya listrik acuan     : 444.0 W
+Efisiensi asumsi       : 0.8
+Inersia nominal        : 1.000000e-04 kg m2
+
+PARAMETER MODEL
+Torsi motor            : 0.542705624 Nm
+Koefisien hambat        : 1.266913754432e-06 Nm s2
+Omega tunak analitik    : 654.498469 rad/s
+
+HASIL SIMULASI
+Omega pada akhir waktu : 654.498387 rad/s
+RPM pada akhir waktu   : 6249.9992 RPM
+Waktu mencapai 95%     : 0.220911 s
+
+VERIFIKASI
+RMSE                   : 9.896855768624e-09 rad/s
+Error maksimum         : 1.115523105000e-07 rad/s
+Error uji kQ = 0       : 1.364242052659e-12 rad/s
+
+Catatan:
+Model merupakan model mekanis tereduksi.
+Efisiensi dan inersia merupakan asumsi.
+Koefisien hambat merupakan parameter efektif hasil kalibrasi.
+Hasil bukan pengukuran transien motor nyata.
